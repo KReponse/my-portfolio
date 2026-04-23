@@ -33,7 +33,7 @@ const About = () => {
           </h2>
 
           <p className="text-gray-400 mb-6 leading-relaxed">
-            I'm <span className="text-white font-semibold">Reponse Dev</span>, 
+            I'm <span className="text-white font-semibold">Reponse KUKINKUNDA</span>, 
             a passionate Full Stack Developer focused on building modern web 
             applications and AI-powered solutions. I enjoy turning ideas into 
             real-world products that are scalable, clean, and user-friendly.
